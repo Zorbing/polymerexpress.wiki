@@ -1,6 +1,6 @@
 Welcome to the PolymerExpress!
 Feel free to edit this page.
-Mark your changes, so that other team member can see them easyly.
+Mark your changes, so that other team member can see them easily.
 
 
 ## Must-have Features from the Excercise
