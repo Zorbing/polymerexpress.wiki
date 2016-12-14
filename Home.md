@@ -1,0 +1,25 @@
+# Welcome to the PolymerExpress
+
+Feel free to edit this page!
+Mark your changes, so that other team member can see them easyly.
+
+
+## Must-have Features from the Excercise
+
+    - list of contacts
+        * uses category color
+        * full text search filter (all contact fields + contact category)
+        * positive + negative filter of categories
+        * list (filter?) of all people with birthday in the next 10 days
+    - list of categories
+        * function to send mail to all people in one category
+    - list of all companies
+
+
+## Additional Specifications from us
+    - a contact must have either phone number, email address or name
+
+
+## Example for Database Structure
+
+![Data Structure](https://i.gyazo.com/thumb/1200/_748ae196503f09e6f95c891278319cb2-jpg.jpg)
