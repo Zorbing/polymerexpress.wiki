@@ -1,6 +1,5 @@
 Welcome to the PolymerExpress!
-Feel free to edit this page.
-Mark your changes, so that other team member can see them easily.
+There is a page for [[getting started|Getting Started]].
 
 
 ## Must-have Features from the Excercise
