@@ -1,5 +1,3 @@
-# Getting Started
-
 ### Software requirements
 * [Git](https://git-scm.com/downloads) installation
 * [Node.js](https://nodejs.org/en/download/) v6 or v7 (you may have to restart your Windows-PC or reopen your terminals to make node and npm accessible)
