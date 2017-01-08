@@ -12,6 +12,7 @@ There is a page for [[getting started|Getting Started]].
 - list of categories
     * function to send mail to all people in one category
 - list of all companies
+- import contacts from JSON (there are a given [schema](https://contactsampleprovider.herokuapp.com/schema.js) and an [example](https://contactsampleprovider.herokuapp.com/))
 
 
 ## Additional Specifications from us
