@@ -21,3 +21,8 @@ There is a page for [[getting started|Getting Started]].
 ## Example for Database Structure
 
 ![Data Structure](https://i.gyazo.com/thumb/1200/_748ae196503f09e6f95c891278319cb2-jpg.jpg)
+
+
+## Requirements Mindmap
+
+[![Requirements in Freemind](https://cdn.discordapp.com/attachments/260542419878019074/267658657347534848/AnforderungenSSE.jpeg)](https://cdn.discordapp.com/attachments/260542419878019074/267658657347534848/AnforderungenSSE.jpeg)
