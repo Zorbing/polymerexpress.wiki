@@ -27,3 +27,8 @@ There is a page for [[getting started|Getting Started]].
 ## Requirements Mindmap
 
 [![Requirements in Freemind](https://cdn.discordapp.com/attachments/260542419878019074/267658657347534848/AnforderungenSSE.jpeg)](https://cdn.discordapp.com/attachments/260542419878019074/267658657347534848/AnforderungenSSE.jpeg)
+
+
+## First draft of the GUI
+
+[![Example GUI powered by MTonne](https://cdn.discordapp.com/attachments/271380420568809472/271389229085360128/mockup_polymerexpress00000000001.jpg)](https://cdn.discordapp.com/attachments/271380420568809472/271389229085360128/mockup_polymerexpress00000000001.jpg)
