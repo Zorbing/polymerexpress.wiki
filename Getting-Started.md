@@ -17,4 +17,3 @@
 * HTML as markup language of the front-end
 * CSS as stylesheet language to alter the presentation of the markup
 * JavaScript for programming the logic in the front-end (client - executed in the webbrowser) and back-end (server - executed in Node.js)
-* TypeScript to write nicer code and compile it to JavaScript
