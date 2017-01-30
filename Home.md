@@ -14,11 +14,6 @@ There is a page for [[getting started|Getting Started]].
 - list of all companies
 - import contacts from JSON (there are a given [schema](https://contactsampleprovider.herokuapp.com/schema.js) and an [example](https://contactsampleprovider.herokuapp.com/))
 
-
-## Additional Specifications from us
-- a contact must have either phone number, email address or name
-
-
 ## Example for Database Structure
 
 ![Data Structure](https://i.gyazo.com/thumb/1200/_748ae196503f09e6f95c891278319cb2-jpg.jpg)
